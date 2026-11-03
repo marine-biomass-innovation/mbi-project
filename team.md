@@ -132,6 +132,8 @@ The goals will be to investigate the development, formulation and testing of fun
 #### Team Leads
 * Sukhinder Cheema, Professor, Memorial University • [&#9993; skaur@mun.ca](mailto:skaur@mun.ca)
 * Karen Doody, Professor, Memorial University • [&#9993; karen.doody@mun.ca](mailto:karen.doody@mun.ca)
+
+#### Academic Researchers
 * Bohdan Luhovvy, Professor, Mount St. Vincent • [&#9993; bohdan.luhovyy@msvu.ca](mailto:bohdan.luhovyy@msvu.ca)
 
 #### Collaborators
@@ -147,7 +149,7 @@ The goals will be to investigate the development, formulation and testing of fun
 * Farinaz Aarabi Najvani, PhD Student, Memorial University
 * Narmada Weerakkody, PhD Student, Memorial University
 * Priya Kathirvel, PhD Student, Mount St. Vincent
-* Mahya Akbari, Masters Student, Memorial University
+* Mahya Akbari, Research Assistant, Memorial University
 * Shima Hajipour, Masters Student, Memorial University
 
 #### Purpose
